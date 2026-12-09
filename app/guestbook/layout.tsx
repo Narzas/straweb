@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -23,5 +24,6 @@ export const metadata: Metadata = {
 };
 
 export default function GuestbookLayout({ children }: { children: React.ReactNode }) {
+  if (!siteConfig.features.guestbook) notFound();
   return <>{children}</>;
 }

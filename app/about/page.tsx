@@ -245,6 +245,7 @@ export default function AboutPage() {
 
       {/* CTA row */}
       <section className="flex flex-col sm:flex-row gap-3">
+        {siteConfig.features.guestbook && (
         <Link
           href="/guestbook"
           className="flex-1 flex items-center justify-center gap-2 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-5 py-3 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:border-teal-400 dark:hover:border-cyan-600 hover:text-teal-600 dark:hover:text-cyan-400 transition-all"
@@ -254,6 +255,7 @@ export default function AboutPage() {
           </svg>
           방명록 남기기
         </Link>
+        )}
         <Link
           href="/contact"
           className="flex-1 flex items-center justify-center gap-2 rounded-xl bg-teal-600 hover:bg-teal-700 dark:bg-cyan-600 dark:hover:bg-cyan-700 px-5 py-3 text-sm font-semibold text-white transition-colors shadow-sm"

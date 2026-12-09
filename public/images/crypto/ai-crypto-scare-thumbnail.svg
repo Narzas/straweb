@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="390" viewBox="0 0 390 390" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <defs>
+    <linearGradient id="thA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="390" fill="url(#thA)"/>
+  
+  <g transform="translate(195 120)">
+    <rect x="-46" y="-6" width="92" height="76" rx="12" fill="#f59e0b"/>
+    <path d="M-30 -6 v-22 a30 30 0 0 1 60 0 v6" fill="none" stroke="#fbbf24" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="0" cy="26" r="9" fill="#78350f"/><rect x="-4" y="30" width="8" height="20" rx="3" fill="#78350f"/>
+    <path d="M60 -50 l14 -14 M70 -30 l20 -4 M44 -62 l4 -20" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="32" y="268" font-size="15" font-weight="700" fill="#a5f3fc">AI와 암호, 그리고 비트코인</text>
+  <text x="32" y="306" font-size="30" font-weight="800" fill="#ffffff">암호가 깨졌다는</text>
+  <text x="32" y="344" font-size="30" font-weight="800" fill="#ffffff">소문의 실체</text>
+</svg>

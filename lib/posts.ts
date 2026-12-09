@@ -95,6 +95,12 @@ function extractToc(markdown: string): TocItem[] {
   return items;
 }
 
+/** frontmatter `hidden: true` 인 글은 목록·검색·RSS·sitemap·상세 페이지 어디에도 노출하지 않음 */
+function isHiddenFile(filename: string): boolean {
+  const { data } = matter(fs.readFileSync(path.join(postsDir, filename), "utf8"));
+  return data.hidden === true;
+}
+
 export function getAllPosts(): PostMeta[] {
   const files = fs.readdirSync(postsDir).filter((f) => f.endsWith(".md"));
 
@@ -104,6 +110,7 @@ export function getAllPosts(): PostMeta[] {
       const slug = filename.replace(/\.md$/, "");
       const raw = fs.readFileSync(filePath, "utf8");
       const { data, content } = matter(raw);
+      if (data.hidden === true) return null;
 
       // date가 Date 객체면 로컬 시각 기준 문자열로 변환 (toISOString은 UTC 변환 → 시간대 오류)
       const rawDate: string = data.date instanceof Date
@@ -137,6 +144,7 @@ export function getAllPosts(): PostMeta[] {
         readTime,
       };
     })
+    .filter((p) => p !== null)
     .sort((a, b) => (a._sortKey < b._sortKey ? 1 : -1))
     .map(({ _sortKey, ...post }) => post) as PostMeta[];
 }
@@ -180,7 +188,7 @@ export function getPostsByTag(tag: string): PostMeta[] {
 export function getAllSlugs(): string[] {
   return fs
     .readdirSync(postsDir)
-    .filter((f) => f.endsWith(".md"))
+    .filter((f) => f.endsWith(".md") && !isHiddenFile(f))
     .map((f) => f.replace(/\.md$/, ""));
 }
 
@@ -190,6 +198,7 @@ export async function getPostBySlug(slug: string): Promise<Post | null> {
 
   const raw = fs.readFileSync(filePath, "utf8");
   const { data, content } = matter(raw);
+  if (data.hidden === true) return null;
 
   const toc = extractToc(content);
 

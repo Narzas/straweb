@@ -4,6 +4,10 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   locale: "ko_KR",
   author: "Stragos",
+  /** 기능 on/off — false면 메뉴 링크 제거 + 페이지·API 404 */
+  features: {
+    guestbook: false,
+  },
   keywords: [
     "개발 블로그",
     "프로그래밍",

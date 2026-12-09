@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  
+  <defs>
+    <linearGradient id="jsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#3b0d1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="330" rx="16" fill="url(#jsBg)"/>
+  <text x="28" y="42" font-size="17" font-weight="700" fill="#f8fafc">2026년 11월부터 바뀐 일본 면세 절차</text>
+  <text x="28" y="66" font-size="12.5" fill="#94a3b8">먼저 세금을 내고, 출국할 때 확인받은 뒤 돌려받는 방식</text>
+  
+    <rect x="24" y="92" width="146" height="190" rx="14" fill="#0b1220" stroke="#f472b6" stroke-opacity="0.7"/>
+    <circle cx="97" cy="126" r="17" fill="#f472b6"/>
+    <text x="97" y="132" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">1</text>
+    <text x="97" y="172" text-anchor="middle" font-size="15" font-weight="800" fill="#f472b6">매장에서 결제</text>
+    <text x="97" y="204" text-anchor="middle" font-size="12.5" fill="#e2e8f0">여권 제시</text><text x="97" y="226" text-anchor="middle" font-size="12.5" fill="#e2e8f0">세금 포함 가격 결제</text><text x="97" y="248" text-anchor="middle" font-size="12.5" fill="#e2e8f0">환급 받을 카드 등록</text>
+    <path d="M173 187 h26 m-8 -7 l8 7 l-8 7" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="196" y="92" width="146" height="190" rx="14" fill="#0b1220" stroke="#fbbf24" stroke-opacity="0.7"/>
+    <circle cx="269" cy="126" r="17" fill="#fbbf24"/>
+    <text x="269" y="132" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">2</text>
+    <text x="269" y="172" text-anchor="middle" font-size="15" font-weight="800" fill="#fbbf24">짐 부치기 전</text>
+    <text x="269" y="204" text-anchor="middle" font-size="12.5" fill="#e2e8f0">국제선 출발 로비</text><text x="269" y="226" text-anchor="middle" font-size="12.5" fill="#e2e8f0">세관 키오스크에</text><text x="269" y="248" text-anchor="middle" font-size="12.5" fill="#e2e8f0">여권 올리기</text>
+    <path d="M345 187 h26 m-8 -7 l8 7 l-8 7" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="368" y="92" width="146" height="190" rx="14" fill="#0b1220" stroke="#34d399" stroke-opacity="0.7"/>
+    <circle cx="441" cy="126" r="17" fill="#34d399"/>
+    <text x="441" y="132" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">3</text>
+    <text x="441" y="172" text-anchor="middle" font-size="15" font-weight="800" fill="#34d399">세관 확인</text>
+    <text x="441" y="204" text-anchor="middle" font-size="12.5" fill="#e2e8f0">GREEN: 바로 완료</text><text x="441" y="226" text-anchor="middle" font-size="12.5" fill="#e2e8f0">RED: 세관 카운터에서</text><text x="441" y="248" text-anchor="middle" font-size="12.5" fill="#e2e8f0">물건 보여주기</text>
+    <path d="M517 187 h26 m-8 -7 l8 7 l-8 7" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="540" y="92" width="146" height="190" rx="14" fill="#0b1220" stroke="#60a5fa" stroke-opacity="0.7"/>
+    <circle cx="613" cy="126" r="17" fill="#60a5fa"/>
+    <text x="613" y="132" text-anchor="middle" font-size="17" font-weight="800" fill="#0f172a">4</text>
+    <text x="613" y="172" text-anchor="middle" font-size="15" font-weight="800" fill="#60a5fa">소비세 환급</text>
+    <text x="613" y="204" text-anchor="middle" font-size="12.5" fill="#e2e8f0">등록한 카드나 계좌로</text><text x="613" y="226" text-anchor="middle" font-size="12.5" fill="#e2e8f0">또는 공항 현금 창구</text>
+    
+  <text x="28" y="310" font-size="12" fill="#64748b">구매 다음 날부터 90일 안에 세관 확인을 받아야 한다</text>
+</svg>

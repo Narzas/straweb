@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="390" viewBox="0 0 390 390" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <defs>
+    <linearGradient id="kthBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#1a2e05"/>
+      <stop offset="100%" stop-color="#365314"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="390" fill="url(#kthBg)"/>
+  <g transform="translate(195 120)" fill="none" stroke-width="10" stroke-linecap="round">
+    <circle r="62" stroke="#bef264" stroke-opacity="0.25"/>
+    <path d="M-26 -40 v80 M-26 4 l44 -44 M-10 -12 l32 52" stroke="#bef264"/>
+    <circle cx="62" cy="0" r="7" fill="#22d3ee" stroke="none"/>
+    <circle cx="-44" cy="44" r="7" fill="#f59e0b" stroke="none"/>
+    <circle cx="-30" cy="-54" r="6" fill="#ecfccb" stroke="none"/>
+  </g>
+  <text x="32" y="268" font-size="15" font-weight="700" fill="#d9f99d">2026년 12월 기준</text>
+  <text x="32" y="306" font-size="30" font-weight="800" fill="#ffffff">카이아 체인</text>
+  <text x="32" y="344" font-size="30" font-weight="800" fill="#ffffff">지금 어디쯤일까</text>
+</svg>

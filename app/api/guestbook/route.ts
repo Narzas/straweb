@@ -1,6 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createServiceClient } from "@/lib/supabase";
 import { rateLimit, getIp } from "@/lib/rate-limit";
+import { siteConfig } from "@/lib/site";
+
+const disabled = () =>
+  !siteConfig.features.guestbook && NextResponse.json({ error: "Not found" }, { status: 404 });
 
 const BLOCKED = [
   // 욕설
@@ -36,6 +40,8 @@ function getClientIp(req: NextRequest): string {
 const PAGE_SIZE = 10;
 
 export async function GET(req: NextRequest) {
+  const off = disabled();
+  if (off) return off;
   const { searchParams } = new URL(req.url);
   const page = Math.max(1, parseInt(searchParams.get("page") ?? "1", 10));
   const from = (page - 1) * PAGE_SIZE;
@@ -64,6 +70,8 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
+  const off = disabled();
+  if (off) return off;
   // Rate limit: IP당 10분에 5개
   const ip = getIp(req);
   if (!rateLimit(`guestbook:${ip}`, 5, 10 * 60_000)) {

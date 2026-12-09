@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="390" viewBox="0 0 390 390" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <defs>
+    <linearGradient id="thB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#0c4a6e"/>
+      <stop offset="100%" stop-color="#155e75"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="390" fill="url(#thB)"/>
+  
+  <g transform="translate(120 52)">
+    <rect width="150" height="140" rx="16" fill="#f8fafc"/>
+    <rect width="150" height="38" rx="16" fill="#ef4444"/><rect y="22" width="150" height="16" fill="#ef4444"/>
+    <text x="75" y="27" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">DEC</text>
+    <text x="75" y="112" text-anchor="middle" font-size="56" font-weight="800" fill="#0f172a">25</text>
+    <rect x="30" y="-12" width="10" height="26" rx="5" fill="#334155"/><rect x="110" y="-12" width="10" height="26" rx="5" fill="#334155"/>
+  </g>
+  <text x="32" y="268" font-size="15" font-weight="700" fill="#a5f3fc">2026년 12월</text>
+  <text x="32" y="306" font-size="30" font-weight="800" fill="#ffffff">코인 투자자가</text>
+  <text x="32" y="344" font-size="30" font-weight="800" fill="#ffffff">챙길 일정</text>
+</svg>

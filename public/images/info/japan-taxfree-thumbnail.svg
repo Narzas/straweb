@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="390" viewBox="0 0 390 390" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <defs>
+    <linearGradient id="jtBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#4c0519"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="390" fill="url(#jtBg)"/>
+  <g transform="translate(195 118)">
+    <rect x="-70" y="-58" width="140" height="116" rx="14" fill="#f8fafc"/>
+    <circle cx="0" cy="-8" r="30" fill="#e11d48"/>
+    <text x="0" y="44" text-anchor="middle" font-size="15" font-weight="800" fill="#0f172a">TAX REFUND</text>
+  </g>
+  <text x="32" y="268" font-size="15" font-weight="700" fill="#fecdd3">2026년 11월 1일부터</text>
+  <text x="32" y="306" font-size="30" font-weight="800" fill="#ffffff">일본 면세가</text>
+  <text x="32" y="344" font-size="30" font-weight="800" fill="#ffffff">이렇게 바뀌었다</text>
+</svg>

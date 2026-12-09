@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  
+  <defs>
+    <linearGradient id="tlBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="380" rx="16" fill="url(#tlBg)"/>
+  <text x="40" y="40" font-size="17" font-weight="700" fill="#f8fafc">2주 동안 벌어진 일</text>
+  <line x1="110" y1="84" x2="110" y2="316" stroke="#334155" stroke-width="2"/>
+  
+    <circle cx="110" cy="84" r="7" fill="#a78bfa"/>
+    <text x="84" y="89" text-anchor="end" font-size="15" font-weight="700" fill="#a78bfa">11/30</text>
+    <text x="134" y="89" font-size="15" font-weight="700" fill="#f1f5f9">앤트로픽, 격자 암호 논문 4편 공개</text>
+    <text x="134" y="112" font-size="12.5" fill="#94a3b8">암호학자 21명 검토 결과: 공격은 진짜지만 비용이 비현실적</text>
+    <circle cx="110" cy="142" r="7" fill="#f59e0b"/>
+    <text x="84" y="147" text-anchor="end" font-size="15" font-weight="700" fill="#f59e0b">12/2</text>
+    <text x="134" y="147" font-size="15" font-weight="700" fill="#f1f5f9">NSA, 양자내성암호 전환 즉시 가속 권고</text>
+    <text x="134" y="170" font-size="12.5" fill="#94a3b8">AI 기업이 정부에 알린 발견을 근거로 제시. 같은 날 즉각적 위협은 아니라는 공동성명</text>
+    <circle cx="110" cy="200" r="7" fill="#f87171"/>
+    <text x="84" y="205" text-anchor="end" font-size="15" font-weight="700" fill="#f87171">12/3</text>
+    <text x="134" y="205" font-size="15" font-weight="700" fill="#f1f5f9">비트코인 하루 12% 하락</text>
+    <text x="134" y="228" font-size="12.5" fill="#94a3b8">같은 날 구글 크롬 P-256 인증서 신뢰 중단 예고, 비트코인 개발자 9명 공동성명</text>
+    <circle cx="110" cy="258" r="7" fill="#22d3ee"/>
+    <text x="84" y="263" text-anchor="end" font-size="15" font-weight="700" fill="#22d3ee">12/5</text>
+    <text x="134" y="263" font-size="15" font-weight="700" fill="#f1f5f9">오픈AI와 앤트로픽 공동성명</text>
+    <text x="134" y="286" font-size="12.5" fill="#94a3b8">대중에게 즉각적인 위협은 아니다. 비트코인 장중 41,334달러 찍고 반등</text>
+    <circle cx="110" cy="316" r="7" fill="#34d399"/>
+    <text x="84" y="321" text-anchor="end" font-size="15" font-weight="700" fill="#34d399">12/7</text>
+    <text x="134" y="321" font-size="15" font-weight="700" fill="#f1f5f9">비트코인 양자내성 업그레이드 초안 공개</text>
+    <text x="134" y="344" font-size="12.5" fill="#94a3b8">블랙록, 피델리티, 코인베이스, 스트래티지가 지지 표명</text>
+</svg>

@@ -74,7 +74,7 @@ DEX의 매매 알고리즘. **수식 하나로 자동 가격 결정.**
 
 **호가창 기반 매매 방식.** 주식 거래소가 쓰는 그 방식이다.
 
-기존 DEX는 거의 다 AMM이었는데, 2024–2026년에 CLOB DEX가 다시 떠오르고 있다. **dYdX, Hyperliquid, [Dango](/posts/dango-exchange-airdrop-guide)** 같은 곳들. 슬리피지가 작고 MEV가 어려워서 트레이더 친화적이다.
+기존 DEX는 거의 다 AMM이었는데, 2024–2026년에 CLOB DEX가 다시 떠오르고 있다. **dYdX, Hyperliquid, Dango** 같은 곳들. 슬리피지가 작고 MEV가 어려워서 트레이더 친화적이다.
 
 ### LP (Liquidity Provider, 유동성 공급자)
 
@@ -232,7 +232,7 @@ DeFi의 가장 독특한 기능 중 하나다. 트랜잭션 종료 전에 갚지
 
 만기일이 따로 없고, 포지션은 청산되거나 직접 닫을 때까지 유지된다.
 
-- **Hyperliquid, dYdX, GMX, [Dango](/posts/dango-exchange-airdrop-guide)** — 메이저 Perps DEX
+- **Hyperliquid, dYdX, GMX, Dango** — 메이저 Perps DEX
 - 레버리지 보통 5–50배 가능
 - 24/7 거래
 
@@ -515,4 +515,3 @@ DeFi 용어는 결국 **"기존 금융을 그대로 옮긴 것"** 이라고 보�
 - [코인판 슬랭·약어 사전](/posts/crypto-slang-dictionary-2026) — 트위터에서 보는 단어들
 - [스테이블코인·가스비·DEX](/posts/crypto-stablecoin-gas-dex-guide) — DeFi 입문 가이드
 - [Apyx 프로토콜 분석](/posts/apyx-protocol-airdrop-guide) — 새로운 스테이블코인 모델
-- [Dango Exchange 분석](/posts/dango-exchange-airdrop-guide) — CLOB DEX 사례

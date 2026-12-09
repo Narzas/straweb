@@ -222,6 +222,23 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
   border-radius: 0.5rem;
 }
 
+/* 이미지 바로 아래 작은 출처 표기 */
+.post-body .img-source {
+  margin-top: -1.25rem;
+  text-align: center;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: #94a3b8;
+}
+.post-body .img-source a {
+  color: inherit;
+  text-decoration: underline;
+}
+.dark .post-body p.img-source,
+.dark .post-body .img-source a {
+  color: #64748b;
+}
+
 /* HR */
 .post-body hr {
   border: none;

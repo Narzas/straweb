@@ -5,6 +5,7 @@ cover: /images/crypto/dango-guide.svg
 description: 자체 Layer 1 위에서 온체인 CLOB을 돌리는 Dango Exchange. Perps 거래량과 볼트 예치로 포인트를 쌓고 DNG 에어드랍을 노리는 전략을 정리했습니다.
 category: 크립토
 tags: [Dango, DNG, 에어드랍, DEX, CLOB, Layer1, Perps, Galxe, OAT, 포인트파밍]
+hidden: true
 ---
 
 DeFi에서 DEX를 쓰다 보면 한 번쯤 짜증나는 순간이 온다.

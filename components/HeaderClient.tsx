@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import ThemeToggle from "./ThemeToggle";
 import GuestbookMinimi from "./GuestbookMinimi";
+import { siteConfig } from "@/lib/site";
 
 type Category = { name: string; count: number };
 
@@ -98,6 +99,7 @@ export default function HeaderClient({ categories }: { categories: Category[] })
         >
           Posts
         </Link>
+        {siteConfig.features.guestbook && (
         <Link
           href="/guestbook"
           className="relative flex items-center px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-300 transition-colors hover:text-gray-900 dark:hover:text-white"
@@ -111,6 +113,7 @@ export default function HeaderClient({ categories }: { categories: Category[] })
             <span className="relative bg-white dark:bg-slate-900" style={{ zIndex: 1 }}>명</span>
           </span>록
         </Link>
+        )}
         <Link
           href="/crypto"
           onClick={handleCryptoClick}
@@ -296,14 +299,16 @@ export default function HeaderClient({ categories }: { categories: Category[] })
           >
             About
           </Link>
-          <Link
-            href="/guestbook"
-            onClick={closeAll}
-            className="flex items-center gap-2 rounded-lg px-3 py-3 text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-slate-800"
-          >
-            <GuestbookMinimi />
-            방명록
-          </Link>
+          {siteConfig.features.guestbook && (
+            <Link
+              href="/guestbook"
+              onClick={closeAll}
+              className="flex items-center gap-2 rounded-lg px-3 py-3 text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-slate-800"
+            >
+              <GuestbookMinimi />
+              방명록
+            </Link>
+          )}
           <Link
             href="/crypto"
             onClick={handleCryptoClick}

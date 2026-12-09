@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  
+  <defs>
+    <linearGradient id="jrBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#3b0d1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="320" rx="16" fill="url(#jrBg)"/>
+  <text x="28" y="42" font-size="17" font-weight="700" fill="#f8fafc">세관 확인은 영수증 한 장 단위로 판정된다</text>
+  <text x="28" y="64" font-size="12.5" fill="#94a3b8">하나라도 없거나 뜯어서 썼다면 그 영수증 전체가 환급에서 빠진다</text>
+  
+    <rect x="40" y="84" width="300" height="160" rx="12" fill="#f8fafc"/>
+    <path d="M40 244 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10" fill="#f8fafc"/>
+    <text x="60" y="114" font-size="14" font-weight="800" fill="#0f172a">영수증 A</text>
+    <line x1="60" y1="126" x2="320" y2="126" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+    
+      <text x="60" y="152" font-size="13" fill="#334155">화장품 세트</text>
+      <text x="320" y="152" text-anchor="end" font-size="12.5" font-weight="700" fill="#16a34a">미개봉</text>
+      <text x="60" y="178" font-size="13" fill="#334155">과자 3봉지</text>
+      <text x="320" y="178" text-anchor="end" font-size="12.5" font-weight="700" fill="#16a34a">미개봉</text>
+      <text x="60" y="204" font-size="13" fill="#334155">상비약</text>
+      <text x="320" y="204" text-anchor="end" font-size="12.5" font-weight="700" fill="#16a34a">미개봉</text>
+    <rect x="80" y="262" width="220" height="30" rx="15" fill="#34d399" fill-opacity="0.18" stroke="#34d399"/>
+    <text x="190" y="282" text-anchor="middle" font-size="13.5" font-weight="800" fill="#34d399">영수증 전체 환급</text>
+  
+    <rect x="380" y="84" width="300" height="160" rx="12" fill="#f8fafc"/>
+    <path d="M380 244 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10" fill="#f8fafc"/>
+    <text x="400" y="114" font-size="14" font-weight="800" fill="#0f172a">영수증 B</text>
+    <line x1="400" y1="126" x2="660" y2="126" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+    
+      <text x="400" y="152" font-size="13" fill="#334155">화장품 세트</text>
+      <text x="660" y="152" text-anchor="end" font-size="12.5" font-weight="700" fill="#16a34a">미개봉</text>
+      <text x="400" y="178" font-size="13" fill="#334155">과자 3봉지</text>
+      <text x="660" y="178" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">1봉지 먹음</text>
+      <text x="400" y="204" font-size="13" fill="#334155">상비약</text>
+      <text x="660" y="204" text-anchor="end" font-size="12.5" font-weight="700" fill="#16a34a">미개봉</text>
+    <rect x="420" y="262" width="220" height="30" rx="15" fill="#f87171" fill-opacity="0.18" stroke="#f87171"/>
+    <text x="530" y="282" text-anchor="middle" font-size="13.5" font-weight="800" fill="#f87171">영수증 전체 환급 불가</text>
+</svg>

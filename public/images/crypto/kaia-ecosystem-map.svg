@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  
+  <defs>
+    <linearGradient id="ecoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="400" rx="16" fill="url(#ecoBg)"/>
+  <text x="30" y="42" font-size="17" font-weight="700" fill="#f8fafc">카이아 생태계 한눈에 보기</text>
+  <text x="30" y="66" font-size="12.5" fill="#94a3b8">메신저 앱을 입구로, 스테이블코인을 결제 수단으로, 금융사를 파트너로</text>
+  
+    <rect x="30" y="92" width="208" height="240" rx="14" fill="#0b1220" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <rect x="30" y="92" width="208" height="44" rx="14" fill="#22d3ee" fill-opacity="0.16"/>
+    <text x="134" y="120" text-anchor="middle" font-size="15" font-weight="800" fill="#22d3ee">사용자 접점</text>
+    <circle cx="50" cy="166" r="3.5" fill="#22d3ee"/><text x="62" y="171" font-size="12.5" fill="#e2e8f0">라인 미니디앱 (72개 출시)</text><circle cx="50" cy="208" r="3.5" fill="#22d3ee"/><text x="62" y="213" font-size="12.5" fill="#e2e8f0">유니파이 지갑 (라인넥스트)</text><circle cx="50" cy="250" r="3.5" fill="#22d3ee"/><text x="62" y="255" font-size="12.5" fill="#e2e8f0">K-Pick (방한 일본인 결제)</text><circle cx="50" cy="292" r="3.5" fill="#22d3ee"/><text x="62" y="297" font-size="12.5" fill="#e2e8f0">해시포트 지갑 (일본)</text>
+    <rect x="256" y="92" width="208" height="240" rx="14" fill="#0b1220" stroke="#bef264" stroke-opacity="0.6"/>
+    <rect x="256" y="92" width="208" height="44" rx="14" fill="#bef264" fill-opacity="0.16"/>
+    <text x="360" y="120" text-anchor="middle" font-size="15" font-weight="800" fill="#bef264">스테이블코인</text>
+    <circle cx="276" cy="166" r="3.5" fill="#bef264"/><text x="288" y="171" font-size="12.5" fill="#e2e8f0">USDT (약 1억 8천만 달러)</text><circle cx="276" cy="208" r="3.5" fill="#bef264"/><text x="288" y="213" font-size="12.5" fill="#e2e8f0">JPYC (엔화)</text><circle cx="276" cy="250" r="3.5" fill="#bef264"/><text x="288" y="255" font-size="12.5" fill="#e2e8f0">원화 스테이블코인 실증</text><circle cx="276" cy="292" r="3.5" fill="#bef264"/><text x="288" y="297" font-size="12.5" fill="#e2e8f0">IDRX, PHPC 등 동남아 통화</text>
+    <rect x="482" y="92" width="208" height="240" rx="14" fill="#0b1220" stroke="#f59e0b" stroke-opacity="0.6"/>
+    <rect x="482" y="92" width="208" height="44" rx="14" fill="#f59e0b" fill-opacity="0.16"/>
+    <text x="586" y="120" text-anchor="middle" font-size="15" font-weight="800" fill="#f59e0b">금융 파트너</text>
+    <circle cx="502" cy="166" r="3.5" fill="#f59e0b"/><text x="514" y="171" font-size="12.5" fill="#e2e8f0">BNK부산은행, KB국민은행</text><circle cx="502" cy="208" r="3.5" fill="#f59e0b"/><text x="514" y="213" font-size="12.5" fill="#e2e8f0">iM뱅크, 헥토이노베이션</text><circle cx="502" cy="250" r="3.5" fill="#f59e0b"/><text x="514" y="255" font-size="12.5" fill="#e2e8f0">넷스타즈, 마이나월렛 (일본)</text><circle cx="502" cy="292" r="3.5" fill="#f59e0b"/><text x="514" y="297" font-size="12.5" fill="#e2e8f0">DOZN, 노부은행 (인니)</text>
+  <text x="30" y="368" font-size="12" fill="#64748b">디파이: 모포(Morpho), 슈퍼언(SuperEarn), 클립 지갑 등</text>
+</svg>

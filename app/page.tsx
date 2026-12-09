@@ -7,7 +7,7 @@ import AdSlot from "@/components/AdSlot";
 import Sidebar from "@/components/Sidebar";
 import RightSidebar from "@/components/RightSidebar";
 import HeroTyping from "@/components/HeroTyping";
-import HeroBattleScene from "@/components/HeroBattleScene";
+import HeroIllustration from "@/components/HeroIllustration";
 import SeasonalEffect from "@/components/SeasonalEffect";
 import ClientOnly from "@/components/ClientOnly";
 
@@ -118,17 +118,16 @@ export default async function HomePage() {
       {/* ── Hero (로컬 개발환경·모바일에서는 숨김) ── */}
       <section className="hidden md:block overflow-hidden rounded-2xl bg-gradient-to-br from-[#0d1117] via-[#161b22] to-[#1a1f2e] text-white ring-1 ring-white/[0.06]">
 
-        {/* 배틀씬 캔버스 영역 */}
-        <div className="relative">
-          <ClientOnly><HeroBattleScene /></ClientOnly>
-
+        {/* 일러스트 영역 */}
+        <div className="relative h-[180px]">
+          <HeroIllustration />
           {/* HeroTyping — 좌상단 고정 */}
-          <div className="absolute top-3 left-5 z-[1]">
+          <div className="absolute top-2 left-3 z-[1] rounded-md bg-[#0d1117]/75 px-2 py-0.5">
             <HeroTyping />
           </div>
         </div>
 
-        {/* 설명 — ATB 패널 바로 아래 */}
+        {/* 설명 */}
         <p className="px-5 py-3.5 text-base leading-relaxed text-slate-300">
           개발하면서 겪은 것들, 관심 가는 것들을 편하게 기록하는 공간입니다.<br />게임, 투자, 일상 등 다양한 주제를 다룹니다.
         </p>

@@ -70,6 +70,68 @@ export default function Sidebar() {
       {/* 시계 + 날씨 */}
       <ClockWeatherWidget />
 
+      {/* 실시간 뉴스 */}
+      <div className="rounded-xl border border-gray-200/80 dark:border-slate-700/60 border-l-2 border-l-teal-400 dark:border-l-cyan-500 bg-white/90 dark:bg-slate-800/80 backdrop-blur-sm px-4 py-3 shadow-sm">
+        <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-gray-400 dark:text-gray-500">
+          실시간 뉴스
+        </p>
+
+        {!newsLoading && categories.length > 0 && (
+          <div className="mb-3 flex flex-wrap gap-1" role="tablist" aria-label="뉴스 카테고리">
+            {categories.map((cat, i) => (
+              <button
+                key={cat.key}
+                role="tab"
+                aria-selected={i === activeTab}
+                onClick={() => setActiveTab(i)}
+                className={`rounded-full px-2.5 py-0.5 text-[11px] font-medium transition-colors ${
+                  i === activeTab
+                    ? "bg-teal-500 text-white"
+                    : "bg-gray-100 dark:bg-slate-700 text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-slate-600"
+                }`}
+              >
+                {cat.label}
+              </button>
+            ))}
+          </div>
+        )}
+
+        {newsLoading ? (
+          <div className="space-y-3">
+            {Array.from({ length: 4 }).map((_, i) => (
+              <div key={i} className="space-y-1">
+                <Skeleton className="h-3 w-full" />
+                <Skeleton className="h-3 w-4/5" />
+              </div>
+            ))}
+          </div>
+        ) : activeNews.length === 0 ? (
+          <p className="text-xs text-gray-400 dark:text-gray-500">뉴스를 불러올 수 없습니다.</p>
+        ) : (
+          <ol className="space-y-3">
+            {activeNews.map((item, i) => (
+              <li key={i} className="flex gap-2">
+                <span className="mt-0.5 flex-shrink-0 text-xs font-bold text-teal-400 w-4">
+                  {i + 1}
+                </span>
+                <div>
+                  <a
+                    href={item.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block text-xs leading-snug text-gray-700 dark:text-gray-300 hover:text-teal-600 dark:hover:text-cyan-400 line-clamp-2 transition-colors"
+                  >
+                    {item.title}
+                  </a>
+                </div>
+              </li>
+            ))}
+          </ol>
+        )}
+
+        <p className="mt-3 text-[10px] text-gray-300 dark:text-slate-600 text-right">Google News</p>
+      </div>
+
       {/* 인기글 */}
       <div className="rounded-xl border border-gray-200/80 dark:border-slate-700/60 border-l-2 border-l-teal-400 dark:border-l-cyan-500 bg-white/90 dark:bg-slate-800/80 backdrop-blur-sm px-4 py-3 shadow-sm">
         <div className="mb-3 flex items-center justify-between">
@@ -156,68 +218,6 @@ export default function Sidebar() {
           </div>
         </div>
       )}
-
-      {/* 실시간 뉴스 */}
-      <div className="rounded-xl border border-gray-200/80 dark:border-slate-700/60 border-l-2 border-l-teal-400 dark:border-l-cyan-500 bg-white/90 dark:bg-slate-800/80 backdrop-blur-sm px-4 py-3 shadow-sm">
-        <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-gray-400 dark:text-gray-500">
-          실시간 뉴스
-        </p>
-
-        {!newsLoading && categories.length > 0 && (
-          <div className="mb-3 flex flex-wrap gap-1" role="tablist" aria-label="뉴스 카테고리">
-            {categories.map((cat, i) => (
-              <button
-                key={cat.key}
-                role="tab"
-                aria-selected={i === activeTab}
-                onClick={() => setActiveTab(i)}
-                className={`rounded-full px-2.5 py-0.5 text-[11px] font-medium transition-colors ${
-                  i === activeTab
-                    ? "bg-teal-500 text-white"
-                    : "bg-gray-100 dark:bg-slate-700 text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-slate-600"
-                }`}
-              >
-                {cat.label}
-              </button>
-            ))}
-          </div>
-        )}
-
-        {newsLoading ? (
-          <div className="space-y-3">
-            {Array.from({ length: 4 }).map((_, i) => (
-              <div key={i} className="space-y-1">
-                <Skeleton className="h-3 w-full" />
-                <Skeleton className="h-3 w-4/5" />
-              </div>
-            ))}
-          </div>
-        ) : activeNews.length === 0 ? (
-          <p className="text-xs text-gray-400 dark:text-gray-500">뉴스를 불러올 수 없습니다.</p>
-        ) : (
-          <ol className="space-y-3">
-            {activeNews.map((item, i) => (
-              <li key={i} className="flex gap-2">
-                <span className="mt-0.5 flex-shrink-0 text-xs font-bold text-teal-400 w-4">
-                  {i + 1}
-                </span>
-                <div>
-                  <a
-                    href={item.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block text-xs leading-snug text-gray-700 dark:text-gray-300 hover:text-teal-600 dark:hover:text-cyan-400 line-clamp-2 transition-colors"
-                  >
-                    {item.title}
-                  </a>
-                </div>
-              </li>
-            ))}
-          </ol>
-        )}
-
-        <p className="mt-3 text-[10px] text-gray-300 dark:text-slate-600 text-right">Google News</p>
-      </div>
     </div>
   );
 }

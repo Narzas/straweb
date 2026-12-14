@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <rect width="720" height="470" rx="16" fill="#f8fafc"/>
+  <text x="36" y="52" font-size="22" font-weight="800" fill="#0f172a">12월 31일이 지나면 되돌릴 수 없는 것</text>
+  <text x="36" y="80" font-size="14" fill="#64748b">2026년 귀속 연말정산 (2027년 1~2월 정산) 기준</text>
+
+  <g font-size="16">
+    <g transform="translate(36 108)">
+      <rect width="648" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="16" y="16" width="24" height="24" rx="6" fill="#10b981"/>
+      <text x="22" y="34" font-size="15" font-weight="800" fill="#ffffff">1</text>
+      <text x="56" y="34" font-weight="700" fill="#0f172a">연금저축·IRP 납입</text>
+      <text x="632" y="34" text-anchor="end" fill="#475569">합산 연 900만 원까지 세액공제</text>
+    </g>
+    <g transform="translate(36 172)">
+      <rect width="648" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="16" y="16" width="24" height="24" rx="6" fill="#10b981"/>
+      <text x="22" y="34" font-size="15" font-weight="800" fill="#ffffff">2</text>
+      <text x="56" y="34" font-weight="700" fill="#0f172a">카드 사용 전략 조정</text>
+      <text x="632" y="34" text-anchor="end" fill="#475569">25% 넘었으면 체크카드·현금영수증</text>
+    </g>
+    <g transform="translate(36 236)">
+      <rect width="648" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="16" y="16" width="24" height="24" rx="6" fill="#10b981"/>
+      <text x="22" y="34" font-size="15" font-weight="800" fill="#ffffff">3</text>
+      <text x="56" y="34" font-weight="700" fill="#0f172a">고향사랑기부</text>
+      <text x="632" y="34" text-anchor="end" fill="#475569">20만 원 기부 시 14만 4천 원 공제</text>
+    </g>
+    <g transform="translate(36 300)">
+      <rect width="648" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="16" y="16" width="24" height="24" rx="6" fill="#10b981"/>
+      <text x="22" y="34" font-size="15" font-weight="800" fill="#ffffff">4</text>
+      <text x="56" y="34" font-weight="700" fill="#0f172a">주택청약 납입</text>
+      <text x="632" y="34" text-anchor="end" fill="#475569">연 300만 원의 40% 소득공제</text>
+    </g>
+    <g transform="translate(36 364)">
+      <rect width="648" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="16" y="16" width="24" height="24" rx="6" fill="#10b981"/>
+      <text x="22" y="34" font-size="15" font-weight="800" fill="#ffffff">5</text>
+      <text x="56" y="34" font-weight="700" fill="#0f172a">혼인신고 (해당자)</text>
+      <text x="632" y="34" text-anchor="end" fill="#475569">결혼세액공제는 현재 2026년 신고분까지</text>
+    </g>
+  </g>
+  <text x="36" y="448" font-size="12" fill="#94a3b8">공제율은 지방소득세 포함 기준</text>
+</svg>

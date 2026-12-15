@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="390" viewBox="0 0 390 390" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <defs>
+    <linearGradient id="lrBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="390" fill="url(#lrBg)"/>
+  <g transform="translate(95 46)">
+    <rect width="200" height="126" rx="12" fill="#f8fafc"/>
+    <rect width="200" height="30" rx="12" fill="#fb923c"/>
+    <rect y="18" width="200" height="12" fill="#fb923c"/>
+    <text x="100" y="21" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">자동차운전면허증</text>
+    <rect x="14" y="42" width="50" height="64" rx="4" fill="#cbd5e1"/>
+    <circle cx="39" cy="64" r="11" fill="#94a3b8"/>
+    <rect x="25" y="80" width="28" height="20" rx="8" fill="#94a3b8"/>
+    <rect x="76" y="46" width="108" height="9" rx="4" fill="#e2e8f0"/>
+    <rect x="76" y="64" width="86" height="9" rx="4" fill="#e2e8f0"/>
+    <text x="76" y="98" font-size="12" font-weight="800" fill="#ea580c">🎂 생일 ±6개월</text>
+  </g>
+  <text x="32" y="236" font-size="15" font-weight="700" fill="#fed7aa">2026년부터 바뀐 기준</text>
+  <text x="32" y="280" font-size="34" font-weight="800" fill="#ffffff">운전면허 갱신</text>
+  <text x="32" y="318" font-size="20" font-weight="800" fill="#ffffff">기간·수수료·준비물 총정리</text>
+  <text x="32" y="350" font-size="14" fill="#fdba74">1~6월생은 12월 31일까지</text>
+</svg>

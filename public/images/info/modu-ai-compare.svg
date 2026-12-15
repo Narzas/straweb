@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <rect width="720" height="440" rx="16" fill="#f8fafc"/>
+  <text x="36" y="52" font-size="22" font-weight="800" fill="#0f172a">모두의 AI, 어디서 어떻게 쓰나</text>
+  <text x="36" y="80" font-size="14" fill="#64748b">2026년 12월 14일 각 사 발표 기준</text>
+  <g transform="translate(36 104)">
+    <rect width="204" height="300" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect width="204" height="64" rx="12" fill="#ef4444"/>
+    <rect y="40" width="204" height="24" fill="#ef4444"/>
+    <text x="102" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">에이닷올</text>
+    <text x="102" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#fee2e2">SKT · 실행형</text>
+    <g font-size="14" fill="#334155">
+      <text x="18" y="96" font-weight="800" fill="#0f172a">☎ 1532-1000</text>
+      <text x="18" y="120">전화·문자, 가입 없이</text>
+      <text x="18" y="152">AI가 대신 전화 걸기</text>
+      <text x="18" y="176">공공 증명서 79종</text>
+      <text x="18" y="200">KTX 예매</text>
+      <text x="18" y="224">취업 지원 (PC 웹)</text>
+      <text x="18" y="272" font-size="12" fill="#64748b">추천: 앱이 어려운 부모님</text>
+    </g>
+  </g>
+  <g transform="translate(258 104)">
+    <rect width="204" height="300" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect width="204" height="64" rx="12" fill="#facc15"/>
+    <rect y="40" width="204" height="24" fill="#facc15"/>
+    <text x="102" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#1f2937">톡톡박사</text>
+    <text x="102" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#713f12">카카오 · 생활형</text>
+    <g font-size="14" fill="#334155">
+      <text x="18" y="96" font-weight="800" fill="#0f172a">💬 카카오톡 안에서</text>
+      <text x="18" y="120">설치 없이, PC 웹도</text>
+      <text x="18" y="152">KTX 조회·예매</text>
+      <text x="18" y="176">전자증명서·국민연금</text>
+      <text x="18" y="200">한글 문서 편집</text>
+      <text x="18" y="224">선톡·예약 알림</text>
+      <text x="18" y="272" font-size="12" fill="#64748b">추천: 카톡을 매일 쓰는 사람</text>
+    </g>
+  </g>
+  <g transform="translate(480 104)">
+    <rect width="204" height="300" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect width="204" height="64" rx="12" fill="#0f172a"/>
+    <rect y="40" width="204" height="24" fill="#0f172a"/>
+    <text x="102" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">이음큐브</text>
+    <text x="102" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#cbd5e1">KT · 연결형</text>
+    <g font-size="14" fill="#334155">
+      <text x="18" y="96" font-weight="800" fill="#0f172a">📺 100번·지니TV·다음</text>
+      <text x="18" y="120">전용 앱·웹도 가능</text>
+      <text x="18" y="152">직방 부동산 매물</text>
+      <text x="18" y="176">혜택알리미·나라장터</text>
+      <text x="18" y="200">콴다 수학 풀이</text>
+      <text x="18" y="224">KTX는 조회만</text>
+      <text x="18" y="272" font-size="12" fill="#64748b">추천: 지니TV 쓰는 집</text>
+    </g>
+  </g>
+</svg>

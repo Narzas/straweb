@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <rect width="720" height="380" rx="16" fill="#f8fafc"/>
+  <text x="36" y="50" font-size="22" font-weight="800" fill="#0f172a">2026년 갱신 대상자, 언제까지 해야 하나</text>
+  <text x="36" y="76" font-size="13" fill="#64748b">2026년 1월 1일 전에 갱신 기간을 받은 사람 (경과조치 적용) 기준</text>
+  <g font-size="12" fill="#64748b" text-anchor="middle">
+    <text x="190" y="110">2026.1.1</text>
+    <text x="470" y="110">2026.12.31</text>
+    <text x="640" y="110">2027</text>
+  </g>
+  <line x1="190" y1="118" x2="190" y2="340" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+  <line x1="470" y1="118" x2="470" y2="340" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 4"/>
+  <g transform="translate(36 140)">
+    <text y="20" font-size="15" font-weight="800" fill="#0f172a">4월 1일생</text>
+    <text y="40" font-size="12" fill="#64748b">상반기 생일</text>
+    <rect x="154" y="6" width="280" height="30" rx="8" fill="#fb923c"/>
+    <text x="294" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2026.1.1 ~ 2026.12.31</text>
+    <text x="450" y="26" font-size="13" font-weight="800" fill="#ef4444">→ 올해 안에</text>
+  </g>
+  <g transform="translate(36 210)">
+    <text y="20" font-size="15" font-weight="800" fill="#0f172a">10월 1일생</text>
+    <text y="40" font-size="12" fill="#64748b">하반기 생일 (공단 예시)</text>
+    <rect x="154" y="6" width="400" height="30" rx="8" fill="#10b981"/>
+    <text x="354" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2026.1.1 ~ 2027.4.1</text>
+    <text x="566" y="26" font-size="13" font-weight="800" fill="#059669">→ 내년 4월까지</text>
+  </g>
+  <g transform="translate(36 280)">
+    <rect width="648" height="44" rx="10" fill="#fff7ed" stroke="#fed7aa"/>
+    <text x="16" y="27" font-size="13" fill="#9a3412">면허증에 적힌 기간은 실제와 다를 수 있어요. 안전운전 통합민원 마이페이지에서 꼭 확인하세요.</text>
+  </g>
+</svg>

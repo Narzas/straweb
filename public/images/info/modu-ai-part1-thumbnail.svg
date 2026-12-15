@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="390" viewBox="0 0 390 390" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <defs>
+    <linearGradient id="maBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="390" fill="url(#maBg1)"/>
+  <g font-weight="800" text-anchor="middle">
+    <g transform="translate(95 120)">
+      <circle r="48" fill="#ef4444"/>
+      <text y="-2" font-size="17" fill="#ffffff">A.ll</text>
+      <text y="18" font-size="11" fill="#fee2e2">SKT</text>
+    </g>
+    <g transform="translate(195 96)">
+      <circle r="48" fill="#facc15"/>
+      <text y="-2" font-size="15" fill="#1f2937">톡톡박사</text>
+      <text y="18" font-size="11" fill="#713f12">카카오</text>
+    </g>
+    <g transform="translate(295 120)">
+      <circle r="48" fill="#f8fafc"/>
+      <text y="-2" font-size="15" fill="#0f172a">이음큐브</text>
+      <text y="18" font-size="11" fill="#475569">KT</text>
+    </g>
+  </g>
+  <text x="32" y="232" font-size="15" font-weight="700" fill="#c7d2fe">12월 15일 출시 · 1부</text>
+  <text x="32" y="276" font-size="34" font-weight="800" fill="#ffffff">모두의 AI</text>
+  <text x="32" y="314" font-size="22" font-weight="800" fill="#ffffff">무료 범위와 3사 차이</text>
+  <text x="32" y="348" font-size="14" fill="#a5b4fc">에이닷올 · 톡톡박사 · 이음큐브</text>
+</svg>

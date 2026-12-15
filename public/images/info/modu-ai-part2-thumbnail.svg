@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="390" viewBox="0 0 390 390" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <defs>
+    <linearGradient id="maBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="390" fill="url(#maBg2)"/>
+  <g transform="translate(32 52)" font-weight="700">
+    <rect width="326" height="40" rx="10" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="16" y="26" font-size="15" fill="#fecaca">☎ 1532-1000</text>
+    <text x="310" y="26" text-anchor="end" font-size="13" fill="#e9d5ff">에이닷올</text>
+    <rect y="52" width="326" height="40" rx="10" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="16" y="78" font-size="15" fill="#fef08a">💬 카카오톡</text>
+    <text x="310" y="78" text-anchor="end" font-size="13" fill="#e9d5ff">톡톡박사</text>
+    <rect y="104" width="326" height="40" rx="10" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="16" y="130" font-size="15" fill="#e2e8f0">📺 100번 · 지니TV</text>
+    <text x="310" y="130" text-anchor="end" font-size="13" fill="#e9d5ff">이음큐브</text>
+  </g>
+  <text x="32" y="250" font-size="15" font-weight="700" fill="#ddd6fe">모두의 AI · 2부</text>
+  <text x="32" y="294" font-size="34" font-weight="800" fill="#ffffff">서비스별</text>
+  <text x="32" y="336" font-size="34" font-weight="800" fill="#ffffff">사용법 총정리</text>
+</svg>

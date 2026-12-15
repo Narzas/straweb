@@ -122,7 +122,8 @@ export default async function PostPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-    <div className="lg:grid lg:grid-cols-[270px_1fr] lg:gap-8 xl:gap-12">
+    {/* PC: 레이아웃 max-w(1280px) 밖으로 넓혀 사이드바를 왼쪽으로 빼고 본문 폭 확보 (최대 1440px) */}
+    <div className="lg:grid lg:grid-cols-[270px_1fr] lg:gap-8 xl:gap-12 lg:[--post-w:min(calc(100vw_-_5.5rem),1440px)] lg:w-[var(--post-w)] lg:ml-[calc((100%_-_var(--post-w))/2)]">
       <aside className="hidden lg:block">
         <Sidebar />
       </aside>

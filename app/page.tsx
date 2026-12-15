@@ -105,7 +105,8 @@ export default async function HomePage() {
     />
     <ClientOnly><SeasonalEffect season={season} /></ClientOnly>
 
-    <div className="relative z-[1] lg:grid lg:grid-cols-[240px_1fr_220px] lg:gap-6 xl:gap-8">
+    {/* PC: 레이아웃 max-w(1280px) 밖으로 넓혀 양쪽 사이드바를 바깥으로 빼고 가운데 폭 확보 (최대 1440px, 글 페이지와 동일) */}
+    <div className="relative z-[1] lg:grid lg:grid-cols-[240px_1fr_220px] lg:gap-6 xl:gap-8 lg:[--home-w:min(calc(100vw_-_5.5rem),1440px)] lg:w-[var(--home-w)] lg:ml-[calc((100%_-_var(--home-w))/2)]">
 
       {/* ── 왼쪽 사이드바 (lg 이상에서만 표시) ── */}
       <aside className="hidden lg:block">
